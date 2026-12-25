@@ -22,8 +22,8 @@
     "typecheck": "tsc"
   },
   "devDependencies": {
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "openscad-wasm": "0.0.4",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
